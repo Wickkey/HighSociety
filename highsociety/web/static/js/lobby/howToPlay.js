@@ -6,7 +6,7 @@ import { $ } from '../utils/dom.js';
 
 const TABS = ['video', 'practice', 'read'];
 const LAST_TAB_KEY = 'hs_htp_tab';
-const VIDEO_ID = 'WKGdz9DevIY';
+const VIDEO_ID = '5zHchXCRRCY';
 
 function rememberedTab() {
   try {
